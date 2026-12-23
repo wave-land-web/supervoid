@@ -65,4 +65,4 @@ Case studies and press posts are Markdown files in `src/content`, checked agains
 
 ## Workflow
 
-Work on a `type/short-name` branch (`fix/…`, `feat/…`, `chore/…`) and merge into `main` through a pull request. Check changes on a production build (`npm run build`, then `npx serve dist`). Pushes to `main` deploy to production on Netlify.
+Work on a `type/short-name` branch (`fix/…`, `feat/…`, `chore/…`) and merge into `main` through a pull request. GitHub checks each one for type and lint errors, leaked keys, and packages with critical security holes. Check changes on a production build (`npm run build`, then `npx serve dist`). Pushes to `main` deploy to production on Netlify.
